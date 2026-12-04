@@ -1,0 +1,13 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Log files
+*.log
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Temporary files
+*.tmp
